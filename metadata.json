@@ -1,0 +1,7 @@
+{
+  "name": "WPHF Strategic Portal",
+  "description": "A high-fidelity dashboard and strategic assistant for the UN Women WPHF-RRW 2026 application, focusing on Feminist AI and women's mediation networks.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
